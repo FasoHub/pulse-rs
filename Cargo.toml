@@ -1,0 +1,15 @@
+[package]
+name = "fasohub-pulse"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+description = "Application performance monitoring and metrics recorders ported from laravel/pulse for Laravel Rust."
+repository = "https://github.com/FasoHub/pulse-rs"
+homepage = "https://github.com/FasoHub/ecosystem"
+keywords = ["laravel", "pulse", "observability", "metrics", "fasohub"]
+categories = ["web-programming"]
+
+[dependencies]
+
+[lints.rust]
+unsafe_code = "forbid"
